@@ -1,20 +1,25 @@
 body {
     background-color: rgb(77, 25, 112);
     color: violet;
+line-height: 1.6;
+}
+
+div {
+    max-width: 800px;
+    margin: auto;
 }
 
 h1 {
     font-size: 100px;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'michroma', Arial, Helvetica, sans-serif ;
+    text-transform: uppercase;
     text-align: center;
+
 }
+
 a {
     font-size: 40px;
     color: rgb(255, 0, 200);
-}
-
-header {
-    text-align: center;
 }
 
 h2 {
@@ -22,18 +27,9 @@ h2 {
     font-size: 40px;
 }
 
-h3 {
-
-    text-align: center;
-}
-
-p {
-    text-align: center;
-}
-
 ul {
     list-style: none;
-    text-align: center;
+
     font-size: 40px;
 }
 
@@ -43,17 +39,18 @@ img {
 
 }
 
-a:-webkit-any-link {
-    text-align: center;
-    
-}
-
 h3 {
     font-size: 50px;
 }
 
+nav a {
+    margin-top: 25px;
+    text-align: center;
+}
+
 nav a:hover {
     color: rgb(0, 251, 255);
+    text-decoration: underline;
 }
 
 a:hover {
