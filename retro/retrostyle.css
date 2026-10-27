@@ -60,3 +60,20 @@ a:hover {
 p {
     font-size: 25px;
 }
+
+section {
+    background-color: rgb(157, 0, 255);
+    padding: 25px;
+    border-left: 4px solid rgb(18, 1, 255);
+    margin: 20px 0;
+}
+
+.info h2 {
+    margin-top: 0;
+}
+
+.button {
+    background-color: pink;
+    color: palevioletred;
+    padding: 12px 25px;
+}
