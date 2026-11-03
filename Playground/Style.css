@@ -64,3 +64,63 @@ header h1 {
     display: grid;
     place-items: center;
 }
+
+/***************************************** TRAFFIC LIGHT ***************************************************************************************************************************************************************************************************************************************************************************************************************************/
+
+.traffic-light .base {
+    background-color: rgb(41, 41, 41);
+
+    width: 200px;
+    height: 16px;
+
+    border-radius: 0 0 8px 8px;
+}
+
+.traffic-light .pole {
+    background-color: rgb(41, 41, 41);
+    width: 24px;
+    height: 65px;
+    margin: auto;
+}
+
+.traffic-light .housing {
+    width: 200px;
+    height: 100px;
+
+    border: 5px solid rgb(41, 41, 41);
+    background-color: rgb(54, 54, 54);
+    border-radius: 20px;
+}
+
+.traffic-light .red {
+    width: 66px;
+    aspect-ratio: 1 / 1;
+
+    background-color: #ed655c;
+    border: 5px solid #142833;
+    border-radius: 100%;
+    margin-inline: -0.1cm;
+    margin-top: 0.35cm;
+}
+
+.traffic-light .yellow {
+    width: 66px;
+    aspect-ratio: 1 / 1;
+
+    background-color: #fdd459;
+    border: 5px solid #142833;
+    border-radius: 100%;
+    margin-inline: 1.6cm;
+    margin-top: -1.75cm;
+}
+
+.traffic-light .green {
+    width: 66px;
+    aspect-ratio: 1 / 1;
+
+    background-color: #3cff27;
+    border: 5px solid #142833;
+    border-radius: 100%;
+    margin-inline: 3.3cm;
+    margin-top: -1.75cm;
+}
