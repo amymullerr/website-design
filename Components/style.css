@@ -1,0 +1,80 @@
+/* CSS RESET */
+* {
+    box-sizing: border-box;
+    /* scales elements from the border */
+
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgba(230, 168, 255, 0.695);
+    color: rgb(74, 35, 137);
+
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+
+    padding: 1rem;
+    /* rem - root font size - 16px by default */
+}
+
+a {
+    color:#bd94e8 
+    text-underline-offset:0.2rem;
+}
+
+a:hover {
+    color: aliceblue;
+}
+
+/*targets all elements separated with a comma */
+h1,h2,h3,h4,h5,h6 {
+    margin-bottom: 1remm;
+}
+
+ol, ul {
+    padding-left: 1rem;
+}
+
+.container {
+    max-width: 68rem; /* 1088px by default */
+    margin-inline: auto;
+}
+
+.category {
+    background-color: rgb(211, 163, 255);
+    padding: 1rem;
+}
+
+.rounded {
+    border-radius: 0.25rem;
+    overflow: hidden;
+    /* crops out the parts that dont fit */
+}
+
+/************************** CARDS ****************************/
+
+.card {
+    background-color: rgb(170, 130, 207);
+    border: 1px solid #000000;
+}
+
+.card-body {
+    padding: 1.25rem;
+}
+
+.card-image {
+    width: 100%;
+    display: block;
+    aspect-ratio: 4 / 3;
+}
+
+.horizontal-card {
+    display: flex;
+    align-items: center;
+}
+
+.horizontal-card .card-image {
+    width: 33%;
+    aspect-ratio: 4 / 2;
+}
