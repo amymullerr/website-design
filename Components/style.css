@@ -20,9 +20,8 @@ body {
 
 a {
     color:#bd94e8 
-    text-underline-offset:0.2rem;
+    text-underline-offset: 0.2rem;
 }
-
 a:hover {
     color: aliceblue;
 }
@@ -69,6 +68,10 @@ ol, ul {
     aspect-ratio: 4 / 3;
 }
 
+.card.featured > .card-image {
+    aspect-ratio: 8/3;
+}
+
 .horizontal-card {
     display: flex;
     align-items: center;
@@ -77,4 +80,56 @@ ol, ul {
 .horizontal-card .card-image {
     width: 33%;
     aspect-ratio: 4 / 2;
+}
+
+/************************** LAYOUTS ****************************/
+
+.flex-collection {
+    display: flex;
+    gap: 1rem;
+    /* allows the flexbox to overflow into the next line */
+
+    gap: 1rem;
+}
+
+/* > - the next class has to be a direct child */
+.flex-collection > .card {
+    flex-grow: 1;
+    flex-shrink: 1;
+    /* allows the element to resize where possible */
+}
+
+.grid-gallery {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(3, 1fr);
+    /* fr - fraction */
+    /* repeat() - repeats the same output */
+}
+
+/* both classes have to be on the same element */
+.grid-gallery.responsive {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+
+    /*auto-fit calculates on the next value */
+    /* min() calculates the minimum between two values */
+    /* minmax() gets the best value between the specified two */
+}
+
+.grid-gallery.featured {
+    grid-column: span 2;
+    /* spans over two coloumns */
+}
+
+/************************** TRANSITIONS ****************************/
+
+.lift {
+    box-shadow: 0 2px 5px #ffffff20;
+    transition: box-shadow 180ms ease;
+                translate 180ms ease;
+}
+
+lift:hover {
+    box-shadow: 0 5px 12px #ffffff40;
+    translate: 0 -0.25rem;
 }
